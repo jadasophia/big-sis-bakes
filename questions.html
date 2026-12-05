@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ask Big Sis Bakes a baking question, request a recipe, ask about allergy swaps, or share feedback.">
+
+    <title>Questions | Big Sis Bakes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Big Sis Bakes</h1>
+        <p>Supportive beginner baking and allergy-aware ideas</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="pantry.html">Pantry</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="snacks.html">Snacks</a>
+        <a href="questions.html">Questions</a>
+    </nav>
+
+    <main>
+        <section class="welcome">
+            <div class="welcome-text">
+                <h2>Ask Big Sis</h2>
+
+                <p><strong>There absolutely are no silly baking questions!</strong></p>
+
+                <p>
+                    Did your cookies spread too much? Need a swap for an
+                    allergy? Want ideas for a party theme? Send me your
+                    question and I will use it to add new recipes and
+                    guides to the site.
+                </p>
+
+                <p>
+                    You can also alwaysemail me directly at
+                    <a href="mailto:jsmadri3@asu.edu">jsmadri3@asu.edu</a>.
+                </p>
+            </div>
+
+            <img
+                src="images/sifting.jpg"
+                alt="Flour being sifted into a mixing bowl"
+            >
+        </section>
+
+        <h2 class="featured-title">Send a Question</h2>
+
+        <form action="#" method="post">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="topic">Question Type</label>
+            <select id="topic" name="topic">
+                <option value="recipe">Recipe help</option>
+                <option value="swap">Allergy swap</option>
+                <option value="party">Party or snack board idea</option>
+                <option value="feedback">Website feedback</option>
+            </select>
+
+            <label for="allergies">Allergies to Keep in Mind (optional)</label>
+            <input type="text" id="allergies" name="allergies">
+
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+
+            <button type="submit">Send Question</button>
+        </form>
+
+        <h2 class="featured-title">Before You Ask</h2>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Check the Pantry</h3>
+                <p>
+                    Many swap questions are answered on the
+                    <a href="pantry.html">Pantry</a> page, like egg and
+                    buttermilk replacements.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Be Specific</h3>
+                <p>
+                    Tell me which recipe you used and what happened. It
+                    helps me give you a better answer.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Allergy Safety</h3>
+                <p>
+                    I share swap ideas, but always read labels and check
+                    with a doctor about serious allergies.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Big Sis Bakes | Jada Madrigal-Smith</p>
+    </footer>
+</body>
+</html>
